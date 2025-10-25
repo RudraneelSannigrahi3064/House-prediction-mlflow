@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/KIIT/Desktop/MLflow/mlruns/387168926040809884/ada4ec08bb58474ab442b83364302b15/artifacts
+end_time: 1761349090696
+entry_point_name: ''
+experiment_id: '387168926040809884'
+lifecycle_stage: active
+run_id: ada4ec08bb58474ab442b83364302b15
+run_name: big-gull-776
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761349081685
+status: 3
+tags: []
+user_id: KIIT

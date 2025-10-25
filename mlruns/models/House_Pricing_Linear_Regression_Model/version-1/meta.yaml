@@ -1,0 +1,15 @@
+creation_timestamp: 1761348541710
+current_stage: None
+deployment_job_state: null
+description: ''
+last_updated_timestamp: 1761348541710
+model_id: m-5667ab01bfa344bbba0a2fb55913e939
+name: House_Pricing_Linear_Regression_Model
+run_id: 79d2e0c83bcc4729841eb63e1fed0ea7
+run_link: ''
+source: models:/m-5667ab01bfa344bbba0a2fb55913e939
+status: READY
+status_message: null
+storage_location: file:///c:/Users/KIIT/Desktop/MLflow/mlruns/387168926040809884/models/m-5667ab01bfa344bbba0a2fb55913e939/artifacts
+user_id: null
+version: 1

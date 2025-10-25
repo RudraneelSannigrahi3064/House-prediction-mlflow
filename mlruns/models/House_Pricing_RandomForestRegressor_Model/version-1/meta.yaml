@@ -1,0 +1,15 @@
+creation_timestamp: 1761348880271
+current_stage: None
+deployment_job_state: null
+description: ''
+last_updated_timestamp: 1761348880271
+model_id: m-96e655f00beb4e29abaeb8c28ca0bbc9
+name: House_Pricing_RandomForestRegressor_Model
+run_id: e59bffa0a3d34e9c9d8111b49d23ca4a
+run_link: ''
+source: models:/m-96e655f00beb4e29abaeb8c28ca0bbc9
+status: READY
+status_message: null
+storage_location: file:///c:/Users/KIIT/Desktop/MLflow/mlruns/387168926040809884/models/m-96e655f00beb4e29abaeb8c28ca0bbc9/artifacts
+user_id: null
+version: 1

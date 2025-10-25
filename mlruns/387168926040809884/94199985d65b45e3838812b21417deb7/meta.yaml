@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/KIIT/Desktop/MLflow/mlruns/387168926040809884/94199985d65b45e3838812b21417deb7/artifacts
+end_time: 1761349698280
+entry_point_name: ''
+experiment_id: '387168926040809884'
+lifecycle_stage: active
+run_id: 94199985d65b45e3838812b21417deb7
+run_name: intelligent-crow-222
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761349690202
+status: 3
+tags: []
+user_id: KIIT

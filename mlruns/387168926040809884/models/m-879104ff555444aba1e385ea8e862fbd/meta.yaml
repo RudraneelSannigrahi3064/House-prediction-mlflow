@@ -1,0 +1,10 @@
+artifact_location: file:///c:/Users/KIIT/Desktop/MLflow/mlruns/387168926040809884/models/m-879104ff555444aba1e385ea8e862fbd/artifacts
+creation_timestamp: 1761349082030
+experiment_id: '387168926040809884'
+last_updated_timestamp: 1761349090457
+model_id: m-879104ff555444aba1e385ea8e862fbd
+model_type: ''
+name: House_Pricing_Model
+source_run_id: ada4ec08bb58474ab442b83364302b15
+status: 2
+status_message: null

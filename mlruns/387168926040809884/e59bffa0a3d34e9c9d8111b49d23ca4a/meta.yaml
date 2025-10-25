@@ -1,0 +1,15 @@
+artifact_uri: file:///c:/Users/KIIT/Desktop/MLflow/mlruns/387168926040809884/e59bffa0a3d34e9c9d8111b49d23ca4a/artifacts
+deleted_time: 1761348962261
+end_time: 1761348880432
+entry_point_name: ''
+experiment_id: '387168926040809884'
+lifecycle_stage: deleted
+run_id: e59bffa0a3d34e9c9d8111b49d23ca4a
+run_name: vaunted-bass-391
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761348873363
+status: 3
+tags: []
+user_id: KIIT
